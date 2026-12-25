@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">JAAS SHARE</string>
+    <string name="app_tagline">Offline Local File Sharing</string>
+    <string name="notification_channel_transfer_name">JAAS SHARE Transfers</string>
+    <string name="notification_channel_transfer_desc">Active offline file transfer progress and receiver status</string>
+    <string name="notification_transfer_title">JAAS SHARE Transfer</string>
+    <string name="notification_receiver_title">JAAS SHARE Receiver Active</string>
+    <string name="home_send_files">SEND FILES</string>
+    <string name="home_receive_files">RECEIVE FILES</string>
+    <string name="home_nearby_devices">NEARBY DEVICES</string>
+    <string name="home_transfer_history">TRANSFER HISTORY</string>
+    <string name="action_accept">Accept</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="nfc_service_description">JAAS SHARE Tap-to-Share Pairing</string>
+    <string name="nfc_aid_group_description">JAAS SHARE Local Pairing</string>
+    <string name="notification_complete_title">JAAS SHARE Transfer Completed</string>
+</resources>

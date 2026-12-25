@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/nfc_service_description"
+    android:requireDeviceUnlock="true">
+    <aid-group
+        android:category="other"
+        android:description="@string/nfc_aid_group_description">
+        <!-- Proprietary ISO 7816-4 AID for JAAS SHARE pairing handshake (F0 + ASCII "JAASSHARE") -->
+        <aid-filter android:name="F04A4141535348415245" />
+    </aid-group>
+</host-apdu-service>

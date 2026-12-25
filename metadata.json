@@ -1,0 +1,6 @@
+{
+  "name": "JAAS SHARE",
+  "description": "Offline-first, ad-free Android Mobile and Android TV file sharing application using low-level local sockets, Wi-Fi Direct, Hotspot, Same Wi-Fi, and Bluetooth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
